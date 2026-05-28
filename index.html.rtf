@@ -1,0 +1,318 @@
+{\rtf1\ansi\ansicpg932\cocoartf2821
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 <!DOCTYPE html>\
+<html lang="en">\
+<head>\
+    <meta charset="UTF-8">\
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">\
+    <title>Kansai Luxury Tour Guide</title>\
+    <style>\
+        /* \uc0\u20840 \u20307 \u12398 \u12463 \u12540 \u12523 \u12394 \u12488 \u12540 \u12531 \u65288 \u40658 \u12539 \u12468 \u12540 \u12523 \u12489 \u12539 \u30333 \u65289  */\
+        body \{\
+            margin: 0;\
+            font-family: 'Helvetica Neue', Arial, sans-serif;\
+            background-color: #0b0c10;\
+            color: #ffffff;\
+            line-height: 1.8;\
+        \}\
+        \
+        :root \{\
+            --gold: #c5a880;\
+            --dark-gray: #1a1c20;\
+            --border-color: rgba(197, 168, 128, 0.2);\
+        \}\
+\
+        /* \uc0\u22266 \u23450 \u12504 \u12483 \u12480 \u12540  */\
+        header \{\
+            position: fixed;\
+            top: 0;\
+            width: 100%;\
+            background: rgba(11, 12, 16, 0.9);\
+            backdrop-filter: blur(10px);\
+            display: flex;\
+            justify-content: space-between;\
+            align-items: center;\
+            padding: 20px 5%;\
+            box-sizing: border-box;\
+            z-index: 1000;\
+            border-bottom: 1px solid var(--border-color);\
+        \}\
+\
+        .logo \{\
+            font-weight: bold;\
+            font-size: 1.1rem;\
+            letter-spacing: 3px;\
+            color: var(--gold);\
+        \}\
+\
+        nav a \{\
+            color: #fff;\
+            text-decoration: none;\
+            margin-left: 20px;\
+            font-size: 0.85rem;\
+            letter-spacing: 1px;\
+            text-transform: uppercase;\
+        \}\
+\
+        nav a:hover, nav a.active \{\
+            color: var(--gold);\
+        \}\
+\
+        /* \uc0\u12475 \u12463 \u12471 \u12519 \u12531 \u20849 \u36890 \u35373 \u23450  */\
+        section \{\
+            padding: 120px 8% 80px 8%;\
+            border-bottom: 1px solid var(--border-color);\
+        \}\
+\
+        .section-title \{\
+            font-size: 2rem;\
+            letter-spacing: 4px;\
+            color: var(--gold);\
+            text-align: center;\
+            margin-bottom: 60px;\
+            text-transform: uppercase;\
+        \}\
+\
+        /* \uc0\u12468 \u12540 \u12523 \u12489 \u12508 \u12479 \u12531  */\
+        .btn-gold \{\
+            display: inline-block;\
+            padding: 15px 40px;\
+            color: #0b0c10;\
+            background-color: var(--gold);\
+            text-decoration: none;\
+            font-weight: bold;\
+            letter-spacing: 2px;\
+            text-transform: uppercase;\
+            transition: all 0.3s ease;\
+            border: 1px solid var(--gold);\
+        \}\
+\
+        .btn-gold:hover \{\
+            background-color: transparent;\
+            color: var(--gold);\
+        \}\
+\
+        /* 1. \uc0\u12513 \u12452 \u12531 \u12499 \u12472 \u12517 \u12450 \u12523  */\
+        .hero \{\
+            height: 100vh;\
+            display: flex;\
+            flex-direction: column;\
+            justify-content: center;\
+            align-items: center;\
+            text-align: center;\
+            /* \uc0\u8251 \u32972 \u26223 \u12395 \u12362 \u25163 \u25345 \u12385 \u12398 \u20140 \u37117 \u12398 \u30011 \u20687 \u12434 \u12475 \u12483 \u12488 \u12375 \u12390 \u12367 \u12384 \u12373 \u12356  */\
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.85)), url('YOUR_KYOTO_IMAGE_URL') no-repeat center center/cover;\
+            padding: 0 5%;\
+        \}\
+\
+        .hero h1 \{\
+            font-size: 3rem;\
+            letter-spacing: 5px;\
+            margin-bottom: 20px;\
+        \}\
+\
+        .hero p \{\
+            font-size: 1.1rem;\
+            color: #ccc;\
+            max-width: 700px;\
+            margin-bottom: 40px;\
+        \}\
+\
+        /* 2. \uc0\u12503 \u12525 \u12501 \u12451 \u12540 \u12523  */\
+        .profile-container \{\
+            display: flex;\
+            align-items: center;\
+            gap: 50px;\
+            max-width: 1000px;\
+            margin: 0 auto;\
+        \}\
+\
+        .profile-img \{\
+            width: 300px;\
+            height: 300px;\
+            object-fit: cover;\
+            border: 1px solid var(--gold);\
+        \}\
+\
+        .lang-box \{\
+            margin-bottom: 30px;\
+        \}\
+\
+        .lang-label \{\
+            font-size: 0.75rem;\
+            color: var(--gold);\
+            letter-spacing: 1px;\
+            text-transform: uppercase;\
+            display: block;\
+            margin-bottom: 5px;\
+        \}\
+\
+        /* 3. \uc0\u26009 \u37329 \u34920 \u65288 \u12471 \u12531 \u12503 \u12523 \u12486 \u12540 \u12502 \u12523 \u65289  */\
+        .price-table \{\
+            width: 100%;\
+            max-width: 800px;\
+            margin: 0 auto;\
+            border-collapse: collapse;\
+        \}\
+\
+        .price-table th, .price-table td \{\
+            padding: 20px;\
+            text-align: left;\
+            border-bottom: 1px solid rgba(255,255,255,0.1);\
+        \}\
+\
+        .price-table th \{\
+            color: var(--gold);\
+            font-weight: normal;\
+            letter-spacing: 1px;\
+        \}\
+\
+        .price-table tr:hover \{\
+            background-color: rgba(197, 168, 128, 0.05);\
+        \}\
+\
+        /* 4. \uc0\u20104 \u32004 \u12501 \u12457 \u12540 \u12512  */\
+        .booking-form \{\
+            max-width: 600px;\
+            margin: 0 auto;\
+            background-color: var(--dark-gray);\
+            padding: 40px;\
+            border: 1px solid var(--border-color);\
+        \}\
+\
+        .form-group \{\
+            margin-bottom: 25px;\
+        \}\
+\
+        .form-group label \{\
+            display: block;\
+            margin-bottom: 8px;\
+            font-size: 0.85rem;\
+            color: var(--gold);\
+            letter-spacing: 1px;\
+        \}\
+\
+        .form-group input, .form-group select, .form-group textarea \{\
+            width: 100%;\
+            padding: 12px;\
+            background-color: #0b0c10;\
+            border: 1px solid #333;\
+            color: #fff;\
+            box-sizing: border-box;\
+            font-family: inherit;\
+        \}\
+\
+        .form-group input:focus, .form-group select:focus, .form-group textarea:focus \{\
+            border-color: var(--gold);\
+            outline: none;\
+        \}\
+\
+        /* \uc0\u12473 \u12510 \u12507 \u23550 \u24540  */\
+        @media (max-width: 768px) \{\
+            header \{ padding: 20px; \}\
+            nav \{ display: none; \} /* \uc0\u12473 \u12510 \u12507 \u26178 \u12399 \u12471 \u12531 \u12503 \u12523 \u12395 \u12377 \u12427 \u12383 \u12417 \u12490 \u12499 \u38750 \u34920 \u31034  */\
+            .hero h1 \{ font-size: 2rem; \}\
+            .profile-container \{ flex-direction: column; text-align: center; \}\
+            .profile-img \{ width: 200px; height: 200px; \}\
+        \}\
+    </style>\
+</head>\
+<body>\
+\
+    <!-- \uc0\u12504 \u12483 \u12480 \u12540  -->\
+    <header>\
+        <div class="logo">PRIVATE KANSAI</div>\
+        <nav>\
+            <a href="#about">About</a>\
+            <a href="#rates">Rates</a>\
+            <a href="#book">Book Now</a>\
+        </nav>\
+    </header>\
+\
+    <!-- 1. \uc0\u12513 \u12452 \u12531 \u12499 \u12472 \u12517 \u12450 \u12523  -->\
+    <section class="hero">\
+        <h1>BEYOND THE ORDINARY</h1>\
+        <p>[EN] Discover Osaka, Kyoto, and Nara with your private premium guide. A tailored journey built exclusively around your desires.</p>\
+        <p style="font-size: 0.95rem; margin-top: -20px; color: #aaa;">[KR] \uc0\u51204 \u50857  \u54532 \u47532 \u48120 \u50628  \u44032 \u51060 \u46300 \u50752  \u54632 \u44760 \u54616 \u45716  \u50724 \u49324 \u52852 , \u44368 \u53664 , \u45208 \u46972  \u50668 \u54665 . \u50724 \u51649  \u45817 \u49888 \u47564 \u51012  \u50948 \u54644  \u47582 \u52644 \u54868 \u46108  \u53945 \u48324 \u54620  \u50668 \u51221 \u51012  \u49884 \u51089 \u54644 \u48372 \u49464 \u50836 .</p>\
+        <a href="#book" class="btn-gold" style="margin-top: 20px;">Book a Tour</a>\
+    </section>\
+\
+    <!-- 2. \uc0\u12503 \u12525 \u12501 \u12451 \u12540 \u12523 \u12475 \u12463 \u12471 \u12519 \u12531  -->\
+    <section id="about">\
+        <h2 class="section-title">Your Private Guide</h2>\
+        <div class="profile-container">\
+            <!-- \uc0\u8251 \u12371 \u12371 \u12395 \u12354 \u12394 \u12383 \u12398 \u12503 \u12525 \u12501 \u12451 \u12540 \u12523 \u20889 \u30495 \u12434 \u12475 \u12483 \u12488 \u12375 \u12390 \u12367 \u12384 \u12373 \u12356  -->\
+            <img src="YOUR_PROFILE_IMAGE_URL" alt="Guide Photo" class="profile-img">\
+            <div class="profile-text">\
+                <div class="lang-box">\
+                    <span class="lang-label">English</span>\
+                    <p>Welcome to Japan. As your dedicated local expert, I specialize in crafting seamless, high-end travel experiences across Kansai. Let me show you the hidden beauty, rich history, and finest culinary spots away from the crowds.</p>\
+                </div>\
+                <div class="lang-box">\
+                    <span class="lang-label">\uc0\u54620 \u44397 \u50612 </span>\
+                    <p>\uc0\u51068 \u48376 \u50640  \u50724 \u49888  \u44163 \u51012  \u54872 \u50689 \u54633 \u45768 \u45796 . \u44036 \u49324 \u51060  \u51648 \u50669  \u51204 \u47928  \u54532 \u46972 \u51060 \u48727  \u44032 \u51060 \u46300 \u47196 \u49436 , \u44256 \u44061 \u45784 \u44760  \u44032 \u51109  \u50756 \u48317 \u54616 \u44256  \u54408 \u44201  \u51080 \u45716  \u50668 \u54665 \u51012  \u49440 \u49324 \u54633 \u45768 \u45796 . \u48373 \u51105 \u54620  \u51064 \u54028 \u47484  \u48279 \u50612 \u45208  \u49704 \u44200 \u51652  \u47749 \u49548 \u50752  \u44618 \u51008  \u50669 \u49324 , \u44536 \u47532 \u44256  \u52572 \u44256 \u51032  \u48120 \u49885 \u51012  \u50504 \u45236 \u54644  \u46300 \u47532 \u44192 \u49845 \u45768 \u45796 .</p>\
+                </div>\
+            </div>\
+        </div>\
+    </section>\
+\
+    <!-- 3. \uc0\u26009 \u37329 \u34920 \u12475 \u12463 \u12471 \u12519 \u12531  -->\
+    <section id="rates" style="background-color: #0f1115;">\
+        <h2 class="section-title">Rates & Packages</h2>\
+        <table class="price-table">\
+            <thead>\
+                <tr>\
+                    <th>Plan / Course</th>\
+                    <th>Duration</th>\
+                    <th>Price (Group up to 4)</th>\
+                </tr>\
+            </thead>\
+            <tbody>\
+                <tr>\
+                    <td>\
+                        <strong>Full-Day Private Tour</strong><br>\
+                        <span style="font-size:0.85rem; color:#888;">[EN] Customizable (Osaka, Kyoto, or Nara)<br>[KR] \uc0\u47582 \u52644 \u54805  1\u51068  \u53804 \u50612  (\u50724 \u49324 \u52852 , \u44368 \u53664 , \u45208 \u46972  \u51473  \u49440 \u53469 )</span>\
+                    </td>\
+                    <td>8 Hours</td>\
+                    <td style="color: var(--gold); font-weight: bold;">\'a580,000</td>\
+                </tr>\
+                <tr>\
+                    <td>\
+                        <strong>Premium 3-Day Kansai Grand Tour</strong><br>\
+                        <span style="font-size:0.85rem; color:#888;">[EN] Full coverage of Osaka, Kyoto, & Nara<br>[KR] \uc0\u44036 \u49324 \u51060  3\u51068  \u50756 \u51204  \u51221 \u48373  (\u50724 \u49324 \u52852 , \u44368 \u53664 , \u45208 \u46972  \u51204 \u52404 )</span>\
+                    </td>\
+                    <td>3 Days</td>\
+                    <td style="color: var(--gold); font-weight: bold;">\'a5220,000</td>\
+                </tr>\
+            </tbody>\
+        </table>\
+        <p style="text-align: center; font-size: 0.85rem; color: #888; margin-top: 30px;">* Transport fees and admission tickets are not included. / \uc0\u44368 \u53685 \u48708  \u48143  \u51077 \u51109 \u47308 \u45716  \u48324 \u46020 \u51077 \u45768 \u45796 .</p>\
+    </section>\
+\
+    <!-- 4. \uc0\u20104 \u32004 \u12539 \u21839 \u12356 \u21512 \u12431 \u12379 \u12501 \u12457 \u12540 \u12512  -->\
+    <section id="book">\
+        <h2 class="section-title">Reservation</h2>\
+        <div class="booking-form">\
+            <form>\
+                <div class="form-group">\
+                    <label>Full Name / \uc0\u49457 \u54632 </label>\
+                    <input type="text" required placeholder="John Doe / \uc0\u54861 \u44600 \u46041 ">\
+                </div>\
+                <div class="form-group">\
+                    <label>Email Address / \uc0\u51060 \u47700 \u51068 </label>\
+                    <input type="email" required placeholder="example@mail.com">\
+                </div>\
+                <div class="form-group">\
+                    <label>Preferred Date / \uc0\u55148 \u47581  \u45216 \u51676 </label>\
+                    <input type="date" required>\
+                </div>\
+                <div class="form-group">\
+                    <label>Select Plan / \uc0\u53804 \u50612  \u49440 \u53469 </label>\
+                    <select>\
+                        <option>Full-Day Private Tour (\'a580,000)</option>\
+}
